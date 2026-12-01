@@ -1,0 +1,80 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "id": "hello_login",
+      "label": "login()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "hello.py",
+      "file_type": "code",
+      "norm_label": "login()",
+      "source_file": "hello.py",
+      "source_location": "L2"
+    },
+    {
+      "id": "hello",
+      "label": "hello.py",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "hello.py",
+      "file_type": "code",
+      "norm_label": "hello.py",
+      "source_file": "hello.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "readme",
+      "label": "README.md",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "README.md",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": "readme.md",
+      "source_file": "README.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "readme_ost_assignment_2",
+      "label": "OST Assignment 2",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "README.md",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "ost assignment 2",
+      "source_file": "README.md",
+      "source_location": "L1"
+    }
+  ],
+  "links": [
+    {
+      "source": "hello",
+      "target": "hello_login",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "hello.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "readme",
+      "target": "readme_ost_assignment_2",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "L1",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "80cdf22b37e0440df61866c320c5abec8ddb1b5e"
+}

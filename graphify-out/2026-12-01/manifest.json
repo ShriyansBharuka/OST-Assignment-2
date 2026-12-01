@@ -1,0 +1,14 @@
+{
+  "hello.py": {
+    "mtime": 1796146436.2258072,
+    "seen": 1796146436.2268338,
+    "ast_hash": "fa88e69a6561dc9e5a499c57fc590c40",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796146423.3574953,
+    "seen": 1796146436.2268338,
+    "ast_hash": "e17dc32d6d1fa169ace77aa3bbc62627",
+    "semantic_hash": ""
+  }
+}
